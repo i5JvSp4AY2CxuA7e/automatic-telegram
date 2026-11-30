@@ -5,6 +5,7 @@
 
 
 New-Item -ItemType Directory -Force -Path "C:\Users\PC\Documents\Lightshot" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Downloads" | Out-Null
 New-Item -ItemType Directory -Force -Path "D:\Programs\UpNote" | Out-Null
 New-Item -ItemType Directory -Force -Path "D:\Programs\YomiNinja" | Out-Null
 New-Item -ItemType Directory -Force -Path "D:\Stuff\Bookmarks" | Out-Null
@@ -99,6 +100,8 @@ winget install --id PPSSPPTeam.PPSSPP --exact --silent --location "D:\Emulators\
 winget install --id CPUID.CPU-Z --exact --silent --location "D:\Programs\CPU-Z" --accept-package-agreements --accept-source-agreements
 
 winget install --id TechPowerUp.GPU-Z --exact --silent --location "D:\Programs\GPU-Z" --accept-package-agreements --accept-source-agreements
+
+winget install --id GOG.Galaxy --exact --silent --location "D:\Programs\GOG Galaxy" --accept-package-agreements --accept-source-agreements
 
 
 # ---------- manual install ---------- #
