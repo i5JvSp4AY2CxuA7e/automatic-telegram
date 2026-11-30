@@ -1,0 +1,113 @@
+
+
+
+# ---------- folders ---------- #
+
+
+New-Item -ItemType Directory -Force -Path "C:\Users\PC\Documents\Lightshot" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Programs\UpNote" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Programs\YomiNinja" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Stuff\Bookmarks" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Stuff\Extensions" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Stuff\Scripts" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Emulators\Azahar" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\! BIOS" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\3DS" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\3DS\! Updates" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\3DS\! DLC" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\SDC" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\GBA" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\N64" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\NDS" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\NES" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\NGC" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\PS1" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\PS2" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\PSP" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\SGS" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\SNES" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\STN" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\Wii" | Out-Null
+New-Item -ItemType Directory -Force -Path "D:\Roms\WiiU" | Out-Null
+
+
+# ---------- default install ---------- #
+
+
+winget install --id Microsoft.VCRedist.2015+.x64 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.VCRedist.2015+.x86 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.DotNet.DesktopRuntime.6 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.DotNet.DesktopRuntime.8 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.DotNet.DesktopRuntime.9 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.DotNet.DesktopRuntime.10 --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.DirectX --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Parsec.Parsec --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Skillbrains.Lightshot --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Google.JapaneseIME --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Bitwarden.Bitwarden --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Mozilla.Firefox --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Brave.Brave --exact --silent --accept-package-agreements --accept-source-agreements
+
+winget install --id Microsoft.PowerToys --exact --silent --accept-package-agreements --accept-source-agreements
+
+# NVIDIA App #
+winget install --id XP8CLZL93F5Z4P --exact --silent --accept-package-agreements --accept-source-agreements
+
+# NVIDIA Control Panel #
+winget install --id 9NF8H0H7WMLT --exact --silent --accept-package-agreements --accept-source-agreements
+
+# EarTrumpet #
+winget install --id 9NBLGGH516XP --exact --silent --accept-package-agreements --accept-source-agreements
+
+# NanaZip #
+winget install --id 9N8G7TSCL18R --exact --silent --accept-package-agreements --accept-source-agreements
+
+
+# ---------- custom install ---------- #
+
+
+winget install --id SpecialK.SpecialK --exact --silent --location "D:\Programs\Special K" --accept-package-agreements --accept-source-agreements
+
+winget install --id LocalSend.LocalSend --exact --silent --location "D:\Programs\LocalSend" --accept-package-agreements --accept-source-agreements
+
+winget install --id Telegram.TelegramDesktop --exact --silent --location "D:\Programs\Telegram Desktop" --accept-package-agreements --accept-source-agreements
+
+winget install --id voidtools.Everything --exact --silent --location "D:\Programs\Everything" --accept-package-agreements --accept-source-agreements
+
+winget install --id Notepad++.Notepad++ --exact --silent --location "D:\Programs\Notepad++" --accept-package-agreements --accept-source-agreements
+
+winget install --id Valve.Steam --exact --silent --location "D:\Programs\Steam" --accept-package-agreements --accept-source-agreements
+
+winget install --id Gibbed.SteamAchievementManager --exact --silent --location "D:\Programs\SteamAchievementManager" --accept-package-agreements --accept-source-agreements
+
+winget install --id Stenzek.DuckStation --exact --silent --location "D:\Emulators\DuckStation" --accept-package-agreements --accept-source-agreements
+
+winget install --id PPSSPPTeam.PPSSPP --exact --silent --location "D:\Emulators\PPSSPP" --accept-package-agreements --accept-source-agreements
+
+winget install --id CPUID.CPU-Z --exact --silent --location "D:\Programs\CPU-Z" --accept-package-agreements --accept-source-agreements
+
+winget install --id TechPowerUp.GPU-Z --exact --silent --location "D:\Programs\GPU-Z" --accept-package-agreements --accept-source-agreements
+
+
+# ---------- manual install ---------- #
+
+
+winget install --id AzaharEmu.Azahar.MSYS2 --exact --interactive --accept-package-agreements --accept-source-agreements
+
+winget install --id PCSX2Team.PCSX2 --exact --interactive --accept-package-agreements --accept-source-agreements
+
+
+
+
