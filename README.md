@@ -139,8 +139,8 @@ https://github.com/DevYukine/rom-converto
 
 **Scripts**
 
->TwitchADSolutions <br/>
-https://github.com/pixeltris/TwitchAdSolutions
+>AdGuard Extra (For Twitch) <br/>
+https://github.com/AdguardTeam/AdGuardExtra/
 
 >WinUtil (PowerShell) <br/>
 irm "https://christitus.com/win" | iex
