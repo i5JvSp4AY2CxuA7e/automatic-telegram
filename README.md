@@ -136,6 +136,9 @@ https://github.com/gibbed/SteamAchievementManager/releases
 >rom-converto <br/>
 https://github.com/DevYukine/rom-converto
 
+>kimochi <br/>
+https://github.com/KimochiApp/kimochi
+
 
 **Scripts**
 
